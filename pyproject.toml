@@ -18,7 +18,7 @@ dev = [
     "pre-commit>=4.7.0",
     "pyrefly>=1.5.2",
     "pytest>=9.2.0",
-    "ruff>=0.17.5",
+    "ruff>=0.17.6",
 ]
 
 [tool.fastapi]
