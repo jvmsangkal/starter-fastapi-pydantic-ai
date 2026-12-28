@@ -6,11 +6,11 @@ readme = "README.md"
 requires-python = ">=3.15"
 dependencies = [
     "alembic>=1.20.1",
-    "fastapi[standard]>=0.165.0",
+    "fastapi[standard]>=0.169.1",
     "loguru>=0.8.0",
-    "pydantic-ai-slim[openai]>=2.71.0",
+    "pydantic-ai-slim[openai]>=2.84.0",
     "pydantic-settings>=2.16.3",
-    "sqlmodel>=0.0.50",
+    "sqlmodel>=0.0.53",
 ]
 
 [dependency-groups]
